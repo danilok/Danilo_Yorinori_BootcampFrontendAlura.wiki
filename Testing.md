@@ -44,3 +44,33 @@ cypress/fixtures
 cypress/integration/1-getting-started
 cypress/integration/2-advanced-examples
 ```
+
+# Unit tests
+
+## Jest installation
+```
+yarn add -D eslint-plugin-jest jest @types/jest
+```
+
+## Jest Configuration for unit tests
+### jest.config.js
+```
+module.exports = {
+  setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
+  moduleDirectories: [
+    '<rootDir>/node_modules',
+    'node_modules',
+  ],
+  testPathIgnorePatterns: [
+    '<rootDir>/.next/',
+    '<rootDir>/cypress/',
+    '<rootDir>/dist/',
+  ],
+  testEnvironment: 'jsdom',
+};
+````
+
+### jest.setup.js
+```
+// Jest Configs and Extensions
+```
