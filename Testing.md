@@ -77,6 +77,8 @@ module.exports = {
 
 ## package.json
 ```
+scripts: {
     "test": "jest",
-    "test:watch": "jest --watch",
+    "test:watch": "jest --watch"
+}
 ```
