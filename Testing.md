@@ -74,3 +74,9 @@ module.exports = {
 ```
 // Jest Configs and Extensions
 ```
+
+## package.json
+```
+    "test": "jest",
+    "test:watch": "jest --watch",
+```
