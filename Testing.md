@@ -102,9 +102,6 @@ module.exports = {
   env: {
     'jest/globals': true,
   },
-  extends: [
-    'plugin:react/recommended',
-  ],
   ....
   overrides: [
     {
