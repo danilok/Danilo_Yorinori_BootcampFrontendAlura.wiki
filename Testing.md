@@ -86,7 +86,8 @@ scripts: {
 # React Component Tests
 ## React Testing Library Installation (as dev dependency)
 ```
-yarn add @testing-library/react-hooks @testing-library/jest-dom @testing-library/react jest-styled-components jest-canvas-mock eslint-plugin-jest -D
+yarn add @testing-library/react-hooks @testing-library/jest-dom @testing-library/react
+jest-styled-components jest-canvas-mock eslint-plugin-jest -D
 ```
 
 ## jest.setup.js
