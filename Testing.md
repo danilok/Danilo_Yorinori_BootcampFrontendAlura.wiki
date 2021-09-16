@@ -1,6 +1,6 @@
 # E2E Tests
 
-## Cypress instalation
+## Cypress instalation (as dev dependency)
 ```
 yarn add cypress eslint-plugin-cypress -D
 ````
@@ -47,7 +47,7 @@ cypress/integration/2-advanced-examples
 
 # Unit tests
 
-## Jest installation
+## Jest installation (as dev dependency)
 ```
 yarn add -D eslint-plugin-jest jest @types/jest
 ```
@@ -81,4 +81,43 @@ scripts: {
     "test": "jest",
     "test:watch": "jest --watch"
 }
+```
+
+# React Component Tests
+## React Testing Library Installation (as dev dependency)
+```
+yarn add @testing-library/react-hooks @testing-library/jest-dom @testing-library/react jest-styled-components jest-canvas-mock eslint-plugin-jest -D
+```
+
+## jest.setup.js
+```
+import 'jest-styled-components'; // Styled Components
+import 'jest-canvas-mock'; // <Lottie /> (JS-DOM)
+import '@testing-library/jest-dom'; // Traz expects decentes para lidar com styles e outras coisas do HTML
+```
+
+## .eslint.rc
+```
+module.exports = {
+  env: {
+    'jest/globals': true,
+  },
+  extends: [
+    'plugin:react/recommended',
+  ],
+  ....
+  overrides: [
+    {
+      files: [
+        '**/*.test.js',
+      ],
+      plugins: ['jest'],
+      env: {
+        jest: true,
+      },
+      // eslint-disable-next-line global-require, import/no-extraneous-dependencies
+      ...require('eslint-plugin-jest').configs.recommended,
+    },
+  ],
+};
 ```
